@@ -15,6 +15,10 @@ run image
 
      docker run -i -p 5000:5000 name_of_image 
 
+step in to docker shell 
+
+     docker exec -it name-of-running-instance sh 
+
 // the default linux images come with pre installations and this could contain vulnerabilities 
 // tool to scan the docker image for vulnerabilities 
 
