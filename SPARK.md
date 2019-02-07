@@ -1,4 +1,4 @@
-### Installing Jupyter Notetbook 
+### Installing Jupyter Notebook 
 
 Installation Steps:
 Install Jupiter i.e anaconda  
