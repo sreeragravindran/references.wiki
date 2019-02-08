@@ -27,6 +27,6 @@ Install Spylon Package
 
 Run the below in terminal
 
-	Jupiter notebook or IPython notebook
+	jupyter notebook or IPython notebook
 	It will start running on http://localhost:8888  
 '
