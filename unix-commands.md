@@ -1,3 +1,14 @@
+### grep 
+
+#### word count 
+grep “search text” file | wc -l 
+
+#### return Substring 
+Grep -oE “regexpattern” file 
+grep -oe "/trn:tesco:uid:uuid[^.]*" 
+
+#### eliminate duplicates 
+grep “pattern” file | sort -u 
 
 ### Kill process 
 ps -eaf | grep <service> | grep -v grep | awk '{print $2}' | xargs  sudo kill -9
