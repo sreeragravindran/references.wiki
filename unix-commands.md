@@ -10,7 +10,7 @@
 #### eliminate duplicates 
     grep “pattern” file | sort -u 
 
-### Kill process 
+### kill process 
     ps -eaf | grep <service> | grep -v grep | awk '{print $2}' | xargs  sudo kill -9
 
 
