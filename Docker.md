@@ -1,21 +1,21 @@
 DOCKER
 
-remove all none tagged images 
+### remove all none tagged images 
   
     Docker rmi $(docker images -a | grep ‘<none>’ | awk "{print $3}")  
 
-remove all containers 
+### remove all containers 
     
     docker rm $(docker ps -a -q) 
 
-build image
+### build image
     docker build . -t name .  
 
-run image 
+### run image 
 
      docker run -i -p 5000:5000 name_of_image 
 
-step in to docker shell 
+### step in to docker shell 
 
      docker exec -it name-of-running-instance sh 
 
