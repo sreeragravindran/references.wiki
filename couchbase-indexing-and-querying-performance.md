@@ -1,6 +1,6 @@
 ## Problem Statement 
 
-In order to reconcile SVS data with multiple systems, we need to be able to pull the entire list of customerIds ( to start with ) from our couchbase cluster. 
+In order to reconcile data with multiple systems, we need to be able to pull the entire list of customerIds ( to start with ) from our couchbase cluster. 
 
     select customerId from <bucket> where type='account' and scheme='savings'
 
