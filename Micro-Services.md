@@ -1,1 +1,0 @@
-[data : the-hardest-part-about-microservices](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
